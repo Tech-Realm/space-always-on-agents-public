@@ -1,0 +1,9 @@
+id: always-on-agents-public
+title: "Always-on agents (public packs)"
+category: self-hosting-infra
+category_title: "Self-hosting & infra"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the always-on-agents space: 3 complete public packs."
+license: MIT
+env: [AGENT_HOST, AGENT_UNIT, LAUNCHD_LABEL, NTFY_URL, STATUS_TARGETS]

@@ -1,0 +1,6 @@
+checks:
+  - name: lock-prevents-overlap
+    run: "d=$(mktemp -d); python3 code/run_once.py $d/l $d/log 10 -- sleep 2 & sleep 0.5; python3 code/run_once.py $d/l $d/log 10 -- true; wait; wc -l < $d/log"
+    expect_exit: 0
+    expect_stdout: "already running"
+    timeout: 20

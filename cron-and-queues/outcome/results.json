@@ -1,0 +1,96 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 2.33
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:10:41",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted",
+        "run": "r_fe1cb840db",
+        "secs": 2.16
+      },
+      {
+        "at": "2026-12-04T17:56:04",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted",
+        "run": "r_d964e03eb8",
+        "secs": 2.36
+      },
+      {
+        "at": "2026-12-04T17:56:06",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted",
+        "run": "r_f58fbd9911",
+        "secs": 2.36
+      },
+      {
+        "at": "2026-12-04T17:56:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted",
+        "run": "r_976ef16625",
+        "secs": 2.56
+      },
+      {
+        "at": "2026-12-04T18:07:55",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted",
+        "run": "r_26a315edb0",
+        "secs": 2.44
+      },
+      {
+        "at": "2026-12-04T18:07:57",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted",
+        "run": "r_2500e2338e",
+        "secs": 2.16
+      },
+      {
+        "at": "2026-12-04T18:07:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted",
+        "run": "r_fabbeed922",
+        "secs": 2.53
+      },
+      {
+        "at": "2026-12-06T14:49:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "self-hosted",
+        "run": "r_c6ca23b4be",
+        "secs": 2.11
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 8,
+      "total": 8
+    },
+    "route": "self-hosted",
+    "run": "r_c6ca23b4be",
+    "secs": 2.11,
+    "total": 1
+  }
+}
