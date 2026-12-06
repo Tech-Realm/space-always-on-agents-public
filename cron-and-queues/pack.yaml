@@ -12,7 +12,7 @@ routes:
   - id: self-hosted
     cost: local
     needs: {env: [], tools: [python3]}
-    note: "follow spec/SPEC.md with code/ on our own machines (Mac / homelab / VPS). Cost: free (our machines)"
+    note: "follow spec/SPEC.md with code/ on our own machines (Mac / our own hardware / global compute). Cost: free (our machines)"
 level: L0
 outcome_id: "cron-and-queues"
 outcome: "Scheduled jobs that don't overlap or vanish: cron/systemd timers with locks, idempotent state, run logs"
